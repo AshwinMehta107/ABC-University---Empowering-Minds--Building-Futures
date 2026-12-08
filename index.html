@@ -3,230 +3,254 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+    <meta
+      name="description"
+      content="Eduford is a global university where ambitious learners build their future."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
       rel="stylesheet"
     />
-
-    <title>University website design</title>
+    <title>Eduford University | Learn without limits</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <section class="header">
-      <nav>
-        <a href="index.html"><img src="eduford_img/logo.png" /></a>
-
+      <nav aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Eduford home"
+          ><img src="eduford_img/logo.png" alt="Eduford University"
+        /></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <i class="fa fa-bars"></i>
+        </button>
         <div class="nav-links" id="NAVLINKS">
-          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <button class="menu-close" type="button" aria-label="Close menu">
+            <i class="fa fa-times"></i>
+          </button>
           <ul>
-            <li><a href="index.html">HOME</a></li>
-            <li><a href="about.html">ABOUT</a></li>
-            <li><a href="Courses.html">COURSE</a></li>
-            <li><a href="blog.html">BLOG</a></li>
-            <li><a href="contact.html">CONTACT</a></li>
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="Courses.html">Courses</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
-        <i class="fa fa-bars" onclick="ShowMenu()"></i>
       </nav>
-
       <div class="text-box">
-        <h1>WORLD BEST UNIVERSITY</h1>
-
-        <p>
-          MAKING WEBSITE IS NOW ONE OF THE EASIEST THINGS IN THE WORLD. YOU JUST
-          NEED TO LEARN HTML,CSS, <br />
-          JAVASCRIPT AND YOU ARE GOOD TO GO.
+        <p class="eyebrow">A world of opportunity</p>
+        <h1>Learn boldly.<br /><em>Lead kindly.</em></h1>
+        <p class="hero-copy">
+          Join a curious global community and turn your ideas into work that
+          matters. Your next chapter starts at Eduford.
         </p>
-
-        <a href="about.html" class="hero-btn">Visit us to know More </a>
-      </div>
-    </section>
-
-    <!------------ course   --------->
-
-    <section class="course">
-      <h1>Course we offer</h1>
-      <p>
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quaerat,
-        aliquam nesciunt eum asperiores veritatis iusto, delectus facilis iure
-        obcaecati sint, neque tempora atque non exercitationem fugiat est ut
-        assumenda impedit.
-      </p>
-
-      <div class="row">
-        <div class="course-col">
-          <h3>Intermediate</h3>
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rerum,
-            dignissimos, quisquam unde ea esse fugit
-          </p>
-        </div>
-
-        <div class="course-col">
-          <h3>Degree</h3>
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rerum,
-            dignissimos, quisquam unde ea esse fugit
-          </p>
-        </div>
-
-        <div class="course-col">
-          <h3>Post Graduation</h3>
-          <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rerum,
-            dignissimos, quisquam unde ea esse fugit
-          </p>
+        <div class="hero-actions">
+          <a href="Courses.html" class="hero-btn hero-btn-solid"
+            >Explore programmes <span>→</span></a
+          ><a href="about.html" class="text-link"
+            >Discover Eduford <span>↗</span></a
+          >
         </div>
       </div>
+      <a class="scroll-cue" href="#courses"><span></span> Scroll to explore</a>
     </section>
-
-    <!----------- campus  -------->
-
-    <section class="campus">
-      <h1>Our Global Campus</h1>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-      <div class="row">
-        <div class="campus-col">
-          <img src="eduford_img/london.png" />
-          <div class="layer">
-            <h3>LONDON</h3>
-          </div>
-        </div>
-
-        <div class="campus-col">
-          <img src="eduford_img/newyork.png" />
-          <div class="layer">
-            <h3>NEW YORK</h3>
-          </div>
-        </div>
-
-        <div class="campus-col">
-          <img src="eduford_img/washington.png" />
-          <div class="layer">
-            <h3>WASHINGTON</h3>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!----------------- Facilities ------->
-
-    <section class="Facilities">
-      <h1>Our Facilities</h1>
-      <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
-
-      <div class="row">
-        <div class="facilities-col">
-          <img src="eduford_img/library.png" />
-          <h3>WORLD CLASS LIBRARY</h3>
+    <main>
+      <section class="course section" id="courses">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Choose your direction</p>
+          <h2>Education designed around <em>possibility.</em></h2>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Error,
-            soluta.
+            Find the level and learning path that meets you where you are—and
+            takes you further.
           </p>
         </div>
-
-        <div class="facilities-col">
-          <img src="eduford_img/basketball.png" />
-          <h3>LARGEST PLAY GROUND</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Error,
-            soluta.
-          </p>
-        </div>
-
-        <div class="facilities-col">
-          <img src="eduford_img/cafeteria.png" />
-          <h3>TASTY AND HEALTHY FOOD</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Error,
-            soluta.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!------------ testimonials ------------->
-
-    <section class="testimonials">
-      <h1>What Our Students Say</h1>
-      <p>
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea, assumenda.
-      </p>
-
-      <div class="row">
-        <div class="testimonial-col">
-          <img src="eduford_img/user1.jpg" />
-          <div>
+        <div class="row course-grid">
+          <article class="course-col reveal">
+            <span class="course-number">01</span>
+            <h3>Foundation</h3>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. At,
-              reiciendis?
+              Build confidence, core knowledge, and the study skills to make
+              your next move count.
             </p>
-            <h3>Christine Berkley</h3>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-          </div>
-        </div>
-
-        <div class="testimonial-col">
-          <img src="eduford_img/user2.jpg" />
-          <div>
+            <a href="Courses.html">Explore foundation <span>→</span></a>
+          </article>
+          <article class="course-col reveal">
+            <span class="course-number">02</span>
+            <h3>Undergraduate</h3>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. At,
-              reiciendis?
+              Shape your own experience with rigorous teaching, real-world
+              projects, and a vibrant campus life.
             </p>
-            <h3>David Bayer</h3>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star-half-stroke"></i>
-          </div>
+            <a href="Courses.html">Explore degrees <span>→</span></a>
+          </article>
+          <article class="course-col reveal">
+            <span class="course-number">03</span>
+            <h3>Postgraduate</h3>
+            <p>
+              Go deeper in your field, work alongside experts, and turn
+              specialist insight into meaningful impact.
+            </p>
+            <a href="Courses.html">Explore postgraduate <span>→</span></a>
+          </article>
         </div>
+      </section>
+      <section class="campus section section-tint">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A connected community</p>
+          <h2>One university.<br /><em>Three global campuses.</em></h2>
+          <p>
+            Study close to home or broaden your horizon in some of the world’s
+            most exciting cities.
+          </p>
+        </div>
+        <div class="row campus-grid">
+          <a class="campus-col reveal" href="contact.html"
+            ><img src="eduford_img/london.png" alt="London campus" />
+            <div class="layer">
+              <p>01 / Europe</p>
+              <h3>London <span>↗</span></h3>
+            </div></a
+          ><a class="campus-col reveal" href="contact.html"
+            ><img src="eduford_img/newyork.png" alt="New York campus" />
+            <div class="layer">
+              <p>02 / Americas</p>
+              <h3>New York <span>↗</span></h3>
+            </div></a
+          ><a class="campus-col reveal" href="contact.html"
+            ><img src="eduford_img/washington.png" alt="Washington campus" />
+            <div class="layer">
+              <p>03 / Americas</p>
+              <h3>Washington <span>↗</span></h3>
+            </div></a
+          >
+        </div>
+      </section>
+      <section class="Facilities section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Made for momentum</p>
+          <h2>Everything you need to <em>thrive.</em></h2>
+        </div>
+        <div class="row facilities-grid">
+          <article class="facilities-col reveal">
+            <img
+              src="eduford_img/library.png"
+              alt="Students in a bright university library"
+            />
+            <div>
+              <span>01</span>
+              <h3>A library that never stops inspiring</h3>
+              <p>
+                Spaces, collections, and specialists ready for every late-night
+                question and breakthrough.
+              </p>
+            </div>
+          </article>
+          <article class="facilities-col reveal">
+            <img
+              src="eduford_img/basketball.png"
+              alt="Students playing basketball"
+            />
+            <div>
+              <span>02</span>
+              <h3>Move, play, belong</h3>
+              <p>
+                From high-performance sport to weekend clubs, there is a team
+                and a place for everyone.
+              </p>
+            </div>
+          </article>
+          <article class="facilities-col reveal">
+            <img
+              src="eduford_img/cafeteria.png"
+              alt="Students dining at the campus cafe"
+            />
+            <div>
+              <span>03</span>
+              <h3>Good food, great company</h3>
+              <p>
+                Meet over nourishing food, fresh ideas, and a campus culture
+                built around connection.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="testimonials section section-tint">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Student voices</p>
+          <h2>Big ideas need a <em>supportive home.</em></h2>
+        </div>
+        <div class="row testimonials-grid">
+          <article class="testimonial-col reveal">
+            <img src="eduford_img/user1.jpg" alt="Christine Berkley" />
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>
+                “Eduford gave me the confidence to take my ideas seriously. I
+                found mentors who challenged me—and friends who made the whole
+                journey unforgettable.”
+              </p>
+              <h3>Christine Berkley</h3>
+              <span>Computer Science, Class of 2024</span>
+            </div>
+          </article>
+          <article class="testimonial-col reveal">
+            <img src="eduford_img/user2.jpg" alt="David Bayer" />
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>
+                “It is a place where you are encouraged to look beyond the
+                obvious. I graduated with a portfolio, a network, and a much
+                clearer sense of what I can do.”
+              </p>
+              <h3>David Bayer</h3>
+              <span>Business &amp; Innovation, Class of 2023</span>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="cta reveal">
+        <p class="eyebrow">Your future is waiting</p>
+        <h2>Ready to make your<br /><em>mark on the world?</em></h2>
+        <a href="contact.html" class="hero-btn hero-btn-solid"
+          >Start your journey <span>→</span></a
+        >
+      </section>
+    </main>
+    <footer class="footer">
+      <div>
+        <a class="brand" href="index.html"
+          ><img src="eduford_img/logo.png" alt="Eduford University"
+        /></a>
+        <p>
+          Education for the curious, the courageous, and the future-focused.
+        </p>
       </div>
-    </section>
-
-    <!-----  call to action  ----->
-
-    <section class="cta">
-      <h1>
-        Enroll for our various online <br />
-        courses Anywhere from the world
-      </h1>
-
-      <a href="contact.html" class="hero-btn">CONTACT US</a>
-    </section>
+      <div class="footer-links">
+        <a href="about.html">About</a><a href="Courses.html">Programmes</a
+        ><a href="blog.html">Stories</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="icons" aria-label="Social media">
+        <a href="#" aria-label="Facebook"
+          ><i class="fa-brands fa-facebook-f"></i></a
+        ><a href="#" aria-label="Instagram"
+          ><i class="fa-brands fa-instagram"></i></a
+        ><a href="#" aria-label="LinkedIn"
+          ><i class="fa-brands fa-linkedin-in"></i
+        ></a>
+      </div>
+      <p class="copyright">© 2026 Eduford University. Made with care.</p>
+    </footer>
     <script
       src="https://kit.fontawesome.com/4c5e6ee791.js"
       crossorigin="anonymous"
     ></script>
-
-    <!------ Footer------>
-
-    <section class="footer">
-      <h4>About us</h4>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis ab
-        alias beatae ipsam. Deserunt suscipit earum laudantium unde enim
-        facilis!
-      </p>
-
-      <div class="icons">
-        <i class="fa-brands fa-facebook"></i>
-        <i class="fa-brands fa-instagram"></i>
-        <i class="fa-brands fa-telegram"></i>
-        <i class="fa-brands fa-twitter"></i>
-        <i class="fa-brands fa-linkedin"></i>
-      </div>
-
-      <p>Made with <i class="fa-solid fa-heart"></i> by Ashwin Mehta</p>
-    </section>
-
     <script src="script.js"></script>
   </body>
 </html>
